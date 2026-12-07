@@ -1,0 +1,7 @@
+pandas>=2.0
+openpyxl>=3.1
+python-docx>=1.1
+docxcompose>=1.4
+pypdf>=4.0
+# Optional (only if you use Microsoft Word instead of LibreOffice for PDF):
+# docx2pdf
