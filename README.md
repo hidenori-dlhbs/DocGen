@@ -36,3 +36,5 @@ theme edit `DEFAULT_THEME` near the top of `app.py`. (The choice is not saved â€
 Â© 2026 Pragshu Deb. Free for everyone to use.
 This software runs entirely on your own computer and does not store, collect or send any data.
 Please check generated documents before official use; the software is provided "as is", without warranty.
+
+Pull request test
